@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Call Receipt · Player</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/join.css">
+  <script src="/join.js" defer></script>
+</head>
+<body class="player">
+<header class="mast"><div class="shell">
+  <div class="brand"><svg width="24" height="28" viewBox="0 0 28 32" aria-hidden="true"><path fill="#ff9875" d="M1 1H27V31L23 28L19 31L14 28L9 31L5 28L1 31Z"/><path stroke="#13202a" stroke-width="2.4" d="M6 8H22M6 14H17M6 20H12"/></svg>Call Receipt</div>
+  <span id="nav-mode">Private practice</span>
+</div></header>
+<main class="shell">
+  <div id="notice" role="status"></div>
+  <form id="join" method="post">
+    <span class="kicker">Private rehearsal</span>
+    <h1>Ready to hear the call?</h1>
+    <p>Enter the room code from your coach. This browser will keep your place.</p>
+    <label>Room code<input name="code" maxlength="6" minlength="6" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+    <button class="primary">Join rehearsal →</button>
+  </form>
+  <section id="stage" aria-live="polite"></section>
+</main>
+<footer class="shell riot-notice">Call Receipt isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</footer>
+</body>
+</html>

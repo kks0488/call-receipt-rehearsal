@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10161d">
+  <title>Call Receipt · Match prep</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/footprints.js" defer></script>
+  <script src="/join.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body class="scout-mode">
+<header class="mast"><div class="shell">
+  <div class="brand"><svg width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path fill="#ff9875" d="M1 1H27V31L23 28L19 31L14 28L9 31L5 28L1 31Z"/><path stroke="#13202a" stroke-width="2.4" d="M6 8H22M6 14H17M6 20H12"/></svg>Call Receipt</div>
+  <span class="divider">/</span><span id="nav-mode">Match prep</span>
+  <span class="push mono">VALORANT &nbsp; / &nbsp; GAME CHANGERS</span>
+    <button class="link" id="practice" disabled>Open standalone practice →</button>
+  <button class="link" id="back" hidden>← Opponent report</button>
+</div></header>
+<main class="shell">
+  <div class="intro">
+    <h1 id="question">Ready to test a team call?</h1>
+    <p id="guide">Give two players the same instruction and see if they move at the right time.</p>
+  </div>
+  <div id="notice" role="status"></div>
+  <section class="scouting" aria-label="Scout an opponent">
+    <div class="toolbar">
+      <label>Opponent · all series<select id="team" disabled><option>Loading teams…</option></select></label>
+      <label>Map<select id="map" disabled><option>All maps</option></select></label>
+      <label>Opponent side<select id="side" disabled><option value="">Both sides</option><option value="defender">Defense</option><option value="attacker">Attack</option></select></label>
+      <label>Ability<select id="ability" disabled><option>All abilities</option></select></label>
+    </div>
+    <div id="scouting-status" role="status">Loading the team index… You can open standalone practice while you wait.</div>
+    <div id="scouting-results" hidden>
+
+      <div class="tabs">
+        <button id="rank-tab" aria-pressed="true">Opening frequency</button>
+        <button id="spot-tab" aria-pressed="false">Sentinel positions</button>
+        <button id="op-tab" aria-pressed="false">Operator starts & hits</button>
+      </div>
+      <section id="operators" hidden></section>
+      <section id="ranks">
+        <div class="headline"><div><div class="kicker" id="eyebrow"></div><h2 id="verdict"></h2></div>
+          <div class="switch" aria-label="Practice scope"><button data-scope="all" aria-pressed="true">All team names</button><button data-scope="latest" aria-pressed="false">Latest team name</button></div>
+        </div>
+        <p id="basis"></p>
+        <div id="map-check"></div>
+        <div id="comparison"></div>
+        <div class="note">A comparison needs 12+ rounds, 3+ hits and hits in 2+ series on each side of the name filter. Ties have no sole leader.</div>
+      </section>
+      <section id="spots" hidden></section>
+      <details id="source-info"><summary>Match coverage &amp; earlier team names</summary><p id="scouting-context"></p></details>
+    </div>
+  </section>
+  <div class="workspace">
+    <aside class="scene">
+      <span class="kicker" id="source"></span>
+      <h2 id="scene-title"></h2><p id="scene-situation"></p>
+      <p id="observation"></p><div id="film"></div>
+      <div class="kicker">Practice timeline</div>
+      <ol id="scene-events"></ol>
+      <p>Data gives caster position only. Coach sets the lane separately.</p>
+    </aside>
+    <section id="stage" aria-live="polite" aria-busy="true">Loading rehearsal…</section>
+  </div>
+</main>
+<footer class="shell riot-notice">Call Receipt isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</footer>
+</body>
+</html>

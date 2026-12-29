@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: call-receipt
+    runtime: docker
+    plan: free
+    autoDeployTrigger: 'off'
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: JUDGE_USER
+        sync: false
+      - key: JUDGE_PASS
+        sync: false
